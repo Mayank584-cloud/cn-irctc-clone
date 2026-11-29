@@ -4,7 +4,7 @@ import ModifySearch from "../components/ModifySearch";
 import styles from "../styles/TrainSearchResult.module.css";
 import { useNavigate } from "react-router-dom";
 
-const API_URL = "https://mocki.io/v1/dd7aa459-1218-4ba9-9306-94b77ef84757"; // to fetch the train data from the mock API
+const API_URL = "https://mocki.io/v1/6fb16fba-9284-426c-a3c4-599ff0c02f9f"; // to fetch the train data from the mock API
 
 const TrainSearchResult = () => {
     const navigate = useNavigate();
